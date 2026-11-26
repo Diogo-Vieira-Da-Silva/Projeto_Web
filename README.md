@@ -41,7 +41,7 @@ All pages include controls to increase or decrease font size, enable high-contra
 
 ## Published Link
 
-The public URL will be provided once the project is deployed to a free hosting service.
+ https://diogo-vieira-da-silva.github.io/Projeto_Web/
 
 -----------------------------------------------------------------------------------TRADUÇÃO-------------------------------------------------------------------------------------
 
@@ -88,7 +88,7 @@ Todas as páginas incluem controles para aumentar ou diminuir a fonte, ativar al
 
 ## Link de publicação
 
-O endereço público será informado após a publicação em um servidor de hospedagem gratuito.
+ https://diogo-vieira-da-silva.github.io/Projeto_Web/
 
 -----------------------------------------------------------------------------------TRADUCCÍON-----------------------------------------------------------------------------------
 
@@ -135,4 +135,4 @@ Todas las páginas incluyen controles para aumentar o disminuir el tamaño de la
 
 ## Enlace de publicación
 
-La dirección pública se proporcionará tras la publicación en un servidor de alojamiento gratuito.
+ https://diogo-vieira-da-silva.github.io/Projeto_Web/
